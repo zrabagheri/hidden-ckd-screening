@@ -1,0 +1,79 @@
+subgroup,level,model,n,n_ckd,n_hidden,hidden_share_of_ckd,auroc,hidden_capture_top20
+race,Other/Multi,diagnosis,212,27,25,0.926,0.769,0.52
+race,Other/Multi,pu_scar,212,27,25,0.926,0.769,0.52
+race,Other/Multi,oracle,212,27,25,0.926,0.798,0.52
+race,Other/Multi,pu_sar_10pct,212,27,25,0.926,0.728,0.64
+race,Other/Multi,pu_twopart_10pct,212,27,25,0.926,0.799,0.52
+race,Other/Multi,audit_only_10pct,212,27,25,0.926,0.799,0.52
+race,NH White,diagnosis,2469,466,422,0.906,0.744,0.405
+race,NH White,pu_scar,2469,466,422,0.906,0.743,0.405
+race,NH White,oracle,2469,466,422,0.906,0.791,0.533
+race,NH White,pu_sar_10pct,2469,466,422,0.906,0.693,0.438
+race,NH White,pu_twopart_10pct,2469,466,422,0.906,0.773,0.479
+race,NH White,audit_only_10pct,2469,466,422,0.906,0.769,0.474
+race,Mexican American,diagnosis,897,137,132,0.964,0.706,0.386
+race,Mexican American,pu_scar,897,137,132,0.964,0.707,0.386
+race,Mexican American,oracle,897,137,132,0.964,0.766,0.371
+race,Mexican American,pu_sar_10pct,897,137,132,0.964,0.596,0.379
+race,Mexican American,pu_twopart_10pct,897,137,132,0.964,0.731,0.447
+race,Mexican American,audit_only_10pct,897,137,132,0.964,0.73,0.455
+race,NH Black,diagnosis,979,221,202,0.914,0.783,0.569
+race,NH Black,pu_scar,979,221,202,0.914,0.78,0.569
+race,NH Black,oracle,979,221,202,0.914,0.832,0.579
+race,NH Black,pu_sar_10pct,979,221,202,0.914,0.582,0.322
+race,NH Black,pu_twopart_10pct,979,221,202,0.914,0.814,0.54
+race,NH Black,audit_only_10pct,979,221,202,0.914,0.815,0.554
+race,Other Hispanic,diagnosis,579,89,86,0.966,0.708,0.326
+race,Other Hispanic,pu_scar,579,89,86,0.966,0.707,0.326
+race,Other Hispanic,oracle,579,89,86,0.966,0.721,0.395
+race,Other Hispanic,pu_sar_10pct,579,89,86,0.966,0.635,0.337
+race,Other Hispanic,pu_twopart_10pct,579,89,86,0.966,0.703,0.314
+race,Other Hispanic,audit_only_10pct,579,89,86,0.966,0.696,0.314
+insured,uninsured,diagnosis,1224,129,127,0.984,0.712,0.425
+insured,uninsured,pu_scar,1224,129,127,0.984,0.712,0.425
+insured,uninsured,oracle,1224,129,127,0.984,0.747,0.268
+insured,uninsured,pu_sar_10pct,1224,129,127,0.984,0.623,0.449
+insured,uninsured,pu_twopart_10pct,1224,129,127,0.984,0.718,0.299
+insured,uninsured,audit_only_10pct,1224,129,127,0.984,0.714,0.307
+insured,insured,diagnosis,3908,808,738,0.913,0.749,0.438
+insured,insured,pu_scar,3908,808,738,0.913,0.748,0.438
+insured,insured,oracle,3908,808,738,0.913,0.789,0.546
+insured,insured,pu_sar_10pct,3908,808,738,0.913,0.66,0.39
+insured,insured,pu_twopart_10pct,3908,808,738,0.913,0.772,0.503
+insured,insured,audit_only_10pct,3908,808,738,0.913,0.769,0.504
+income,higher,diagnosis,3264,552,514,0.931,0.744,0.377
+income,higher,pu_scar,3264,552,514,0.931,0.743,0.377
+income,higher,oracle,3264,552,514,0.931,0.782,0.455
+income,higher,pu_sar_10pct,3264,552,514,0.931,0.645,0.327
+income,higher,pu_twopart_10pct,3264,552,514,0.931,0.767,0.442
+income,higher,audit_only_10pct,3264,552,514,0.931,0.764,0.446
+income,low (<1.3 PIR),diagnosis,1429,296,268,0.905,0.764,0.578
+income,low (<1.3 PIR),pu_scar,1429,296,268,0.905,0.763,0.578
+income,low (<1.3 PIR),oracle,1429,296,268,0.905,0.808,0.567
+income,low (<1.3 PIR),pu_sar_10pct,1429,296,268,0.905,0.651,0.571
+income,low (<1.3 PIR),pu_twopart_10pct,1429,296,268,0.905,0.776,0.541
+income,low (<1.3 PIR),audit_only_10pct,1429,296,268,0.905,0.774,0.537
+age,>=60,diagnosis,1821,613,556,0.907,0.681,0.514
+age,>=60,pu_scar,1821,613,556,0.907,0.678,0.514
+age,>=60,oracle,1821,613,556,0.907,0.741,0.71
+age,>=60,pu_sar_10pct,1821,613,556,0.907,0.607,0.502
+age,>=60,pu_twopart_10pct,1821,613,556,0.907,0.701,0.674
+age,>=60,audit_only_10pct,1821,613,556,0.907,0.698,0.678
+age,<60,diagnosis,3315,327,311,0.951,0.69,0.296
+age,<60,pu_scar,3315,327,311,0.951,0.689,0.296
+age,<60,oracle,3315,327,311,0.951,0.704,0.138
+age,<60,pu_sar_10pct,3315,327,311,0.951,0.553,0.212
+age,<60,pu_twopart_10pct,3315,327,311,0.951,0.673,0.113
+age,<60,audit_only_10pct,3315,327,311,0.951,0.666,0.113
+sex,female,diagnosis,2586,497,461,0.928,0.724,0.434
+sex,female,pu_scar,2586,497,461,0.928,0.722,0.434
+sex,female,oracle,2586,497,461,0.928,0.772,0.492
+sex,female,pu_sar_10pct,2586,497,461,0.928,0.644,0.449
+sex,female,pu_twopart_10pct,2586,497,461,0.928,0.757,0.482
+sex,female,audit_only_10pct,2586,497,461,0.928,0.754,0.473
+sex,male,diagnosis,2550,443,406,0.916,0.768,0.438
+sex,male,pu_scar,2550,443,406,0.916,0.767,0.438
+sex,male,oracle,2550,443,406,0.916,0.811,0.52
+sex,male,pu_sar_10pct,2550,443,406,0.916,0.641,0.34
+sex,male,pu_twopart_10pct,2550,443,406,0.916,0.784,0.463
+sex,male,audit_only_10pct,2550,443,406,0.916,0.784,0.478

@@ -1,0 +1,17 @@
+model,training,rule,auroc,capture,ppv,nns,capture_lo,capture_hi
+LR,diagnosis,global,0.729,0.417,0.357,2.804,0.391,0.447
+LR,diagnosis,age_stratified,0.729,0.329,0.281,3.562,0.302,0.358
+LR,oracle,global,0.77,0.49,0.419,2.388,0.461,0.522
+LR,oracle,age_stratified,0.77,0.376,0.321,3.115,0.345,0.405
+LR,target_hidden,global,0.77,0.49,0.419,2.388,0.459,0.522
+LR,target_hidden,age_stratified,0.77,0.374,0.319,3.137,0.35,0.406
+LR,audit_10pct,global,0.759,0.476,0.407,2.46,0.44,0.516
+LR,audit_10pct,age_stratified,0.759,0.35,0.299,3.349,0.319,0.382
+GB,diagnosis,global,0.712,0.407,0.348,2.875,0.381,0.438
+GB,diagnosis,age_stratified,0.712,0.334,0.285,3.508,0.309,0.363
+GB,oracle,global,0.782,0.519,0.444,2.253,0.492,0.55
+GB,oracle,age_stratified,0.782,0.384,0.328,3.053,0.352,0.411
+GB,target_hidden,global,0.779,0.513,0.438,2.281,0.484,0.543
+GB,target_hidden,age_stratified,0.779,0.389,0.332,3.013,0.361,0.416
+GB,audit_10pct,global,0.757,0.476,0.407,2.457,0.436,0.516
+GB,audit_10pct,age_stratified,0.757,0.355,0.302,3.311,0.313,0.394

@@ -1,0 +1,145 @@
+model,training,rule,group,n_hidden,capture
+LR,diagnosis,global,age <40,501,0.084
+LR,diagnosis,global,age 40-59,882,0.379
+LR,diagnosis,global,age >=60,2442,0.559
+LR,diagnosis,global,uninsured,569,0.359
+LR,diagnosis,global,insured,3254,0.472
+LR,diagnosis,global,low income,1241,0.551
+LR,diagnosis,global,Hispanic,814,0.4
+LR,diagnosis,global,NH Black,990,0.509
+LR,diagnosis,global,NH White,1596,0.439
+LR,diagnosis,age_stratified,age <40,501,0.343
+LR,diagnosis,age_stratified,age 40-59,882,0.412
+LR,diagnosis,age_stratified,age >=60,2442,0.319
+LR,diagnosis,age_stratified,uninsured,569,0.424
+LR,diagnosis,age_stratified,insured,3254,0.329
+LR,diagnosis,age_stratified,low income,1241,0.461
+LR,diagnosis,age_stratified,Hispanic,814,0.333
+LR,diagnosis,age_stratified,NH Black,990,0.398
+LR,diagnosis,age_stratified,NH White,1596,0.296
+LR,oracle,global,age <40,501,0.008
+LR,oracle,global,age 40-59,882,0.215
+LR,oracle,global,age >=60,2442,0.756
+LR,oracle,global,uninsured,569,0.253
+LR,oracle,global,insured,3254,0.582
+LR,oracle,global,low income,1241,0.551
+LR,oracle,global,Hispanic,814,0.43
+LR,oracle,global,NH Black,990,0.584
+LR,oracle,global,NH White,1596,0.57
+LR,oracle,age_stratified,age <40,501,0.367
+LR,oracle,age_stratified,age 40-59,882,0.437
+LR,oracle,age_stratified,age >=60,2442,0.371
+LR,oracle,age_stratified,uninsured,569,0.329
+LR,oracle,age_stratified,insured,3254,0.396
+LR,oracle,age_stratified,low income,1241,0.443
+LR,oracle,age_stratified,Hispanic,814,0.35
+LR,oracle,age_stratified,NH Black,990,0.474
+LR,oracle,age_stratified,NH White,1596,0.336
+LR,target_hidden,global,age <40,501,0.006
+LR,target_hidden,global,age 40-59,882,0.209
+LR,target_hidden,global,age >=60,2442,0.757
+LR,target_hidden,global,uninsured,569,0.258
+LR,target_hidden,global,insured,3254,0.58
+LR,target_hidden,global,low income,1241,0.546
+LR,target_hidden,global,Hispanic,814,0.432
+LR,target_hidden,global,NH Black,990,0.576
+LR,target_hidden,global,NH White,1596,0.571
+LR,target_hidden,age_stratified,age <40,501,0.367
+LR,target_hidden,age_stratified,age 40-59,882,0.433
+LR,target_hidden,age_stratified,age >=60,2442,0.372
+LR,target_hidden,age_stratified,uninsured,569,0.341
+LR,target_hidden,age_stratified,insured,3254,0.394
+LR,target_hidden,age_stratified,low income,1241,0.45
+LR,target_hidden,age_stratified,Hispanic,814,0.353
+LR,target_hidden,age_stratified,NH Black,990,0.472
+LR,target_hidden,age_stratified,NH White,1596,0.34
+LR,audit_10pct,global,age <40,501,0.015
+LR,audit_10pct,global,age 40-59,882,0.228
+LR,audit_10pct,global,age >=60,2442,0.725
+LR,audit_10pct,global,uninsured,569,0.286
+LR,audit_10pct,global,insured,3254,0.558
+LR,audit_10pct,global,low income,1241,0.537
+LR,audit_10pct,global,Hispanic,814,0.381
+LR,audit_10pct,global,NH Black,990,0.585
+LR,audit_10pct,global,NH White,1596,0.561
+LR,audit_10pct,age_stratified,age <40,501,0.341
+LR,audit_10pct,age_stratified,age 40-59,882,0.417
+LR,audit_10pct,age_stratified,age >=60,2442,0.353
+LR,audit_10pct,age_stratified,uninsured,569,0.352
+LR,audit_10pct,age_stratified,insured,3254,0.369
+LR,audit_10pct,age_stratified,low income,1241,0.433
+LR,audit_10pct,age_stratified,Hispanic,814,0.29
+LR,audit_10pct,age_stratified,NH Black,990,0.466
+LR,audit_10pct,age_stratified,NH White,1596,0.334
+GB,diagnosis,global,age <40,501,0.086
+GB,diagnosis,global,age 40-59,882,0.384
+GB,diagnosis,global,age >=60,2442,0.529
+GB,diagnosis,global,uninsured,569,0.332
+GB,diagnosis,global,insured,3254,0.456
+GB,diagnosis,global,low income,1241,0.501
+GB,diagnosis,global,Hispanic,814,0.442
+GB,diagnosis,global,NH Black,990,0.446
+GB,diagnosis,global,NH White,1596,0.444
+GB,diagnosis,age_stratified,age <40,501,0.335
+GB,diagnosis,age_stratified,age 40-59,882,0.392
+GB,diagnosis,age_stratified,age >=60,2442,0.31
+GB,diagnosis,age_stratified,uninsured,569,0.355
+GB,diagnosis,age_stratified,insured,3254,0.329
+GB,diagnosis,age_stratified,low income,1241,0.421
+GB,diagnosis,age_stratified,Hispanic,814,0.382
+GB,diagnosis,age_stratified,NH Black,990,0.335
+GB,diagnosis,age_stratified,NH White,1596,0.31
+GB,oracle,global,age <40,501,0.064
+GB,oracle,global,age 40-59,882,0.264
+GB,oracle,global,age >=60,2442,0.753
+GB,oracle,global,uninsured,569,0.304
+GB,oracle,global,insured,3254,0.593
+GB,oracle,global,low income,1241,0.541
+GB,oracle,global,Hispanic,814,0.446
+GB,oracle,global,NH Black,990,0.58
+GB,oracle,global,NH White,1596,0.621
+GB,oracle,age_stratified,age <40,501,0.401
+GB,oracle,age_stratified,age 40-59,882,0.48
+GB,oracle,age_stratified,age >=60,2442,0.385
+GB,oracle,age_stratified,uninsured,569,0.364
+GB,oracle,age_stratified,insured,3254,0.417
+GB,oracle,age_stratified,low income,1241,0.445
+GB,oracle,age_stratified,Hispanic,814,0.344
+GB,oracle,age_stratified,NH Black,990,0.459
+GB,oracle,age_stratified,NH White,1596,0.43
+GB,target_hidden,global,age <40,501,0.044
+GB,target_hidden,global,age 40-59,882,0.255
+GB,target_hidden,global,age >=60,2442,0.757
+GB,target_hidden,global,uninsured,569,0.292
+GB,target_hidden,global,insured,3254,0.593
+GB,target_hidden,global,low income,1241,0.527
+GB,target_hidden,global,Hispanic,814,0.441
+GB,target_hidden,global,NH Black,990,0.575
+GB,target_hidden,global,NH White,1596,0.622
+GB,target_hidden,age_stratified,age <40,501,0.411
+GB,target_hidden,age_stratified,age 40-59,882,0.474
+GB,target_hidden,age_stratified,age >=60,2442,0.381
+GB,target_hidden,age_stratified,uninsured,569,0.378
+GB,target_hidden,age_stratified,insured,3254,0.411
+GB,target_hidden,age_stratified,low income,1241,0.446
+GB,target_hidden,age_stratified,Hispanic,814,0.357
+GB,target_hidden,age_stratified,NH Black,990,0.442
+GB,target_hidden,age_stratified,NH White,1596,0.432
+GB,audit_10pct,global,age <40,501,0.037
+GB,audit_10pct,global,age 40-59,882,0.201
+GB,audit_10pct,global,age >=60,2442,0.731
+GB,audit_10pct,global,uninsured,569,0.234
+GB,audit_10pct,global,insured,3254,0.568
+GB,audit_10pct,global,low income,1241,0.481
+GB,audit_10pct,global,Hispanic,814,0.411
+GB,audit_10pct,global,NH Black,990,0.524
+GB,audit_10pct,global,NH White,1596,0.601
+GB,audit_10pct,age_stratified,age <40,501,0.348
+GB,audit_10pct,age_stratified,age 40-59,882,0.428
+GB,audit_10pct,age_stratified,age >=60,2442,0.348
+GB,audit_10pct,age_stratified,uninsured,569,0.306
+GB,audit_10pct,age_stratified,insured,3254,0.377
+GB,audit_10pct,age_stratified,low income,1241,0.356
+GB,audit_10pct,age_stratified,Hispanic,814,0.33
+GB,audit_10pct,age_stratified,NH Black,990,0.393
+GB,audit_10pct,age_stratified,NH White,1596,0.383
