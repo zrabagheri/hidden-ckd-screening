@@ -2,7 +2,7 @@
 
 Code for the manuscript **"Correcting Diagnosis-Label Bias in Screening for Undiagnosed
 Chronic Kidney Disease: A Machine Learning Study with Temporal Validation in NHANES"**
-(Zahra Bagheri, in preparation).
+(Zahra Bagheri, submitted).
 
 ## The question
 
