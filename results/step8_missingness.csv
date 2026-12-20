@@ -1,0 +1,25 @@
+,missing_dev,missing_test
+age,0.0,0.0
+female,0.0,0.0
+income_pir,0.0555,0.0856
+education,0.0013,0.0004
+bmi,0.0237,0.0102
+waist,0.0335,0.0322
+sbp,0.0487,0.0344
+dbp,0.0487,0.0344
+told_htn,0.008,0.0008
+htn_meds,0.0656,0.0412
+told_high_chol,0.3117,0.2923
+told_diabetes,0.0165,0.0166
+chf,0.0036,0.0036
+chd,0.0053,0.0036
+heart_attack,0.0015,0.0016
+stroke,0.0014,0.003
+ever_smoker,0.0008,0.0008
+insured,0.0076,0.0006
+self_rated_health,0.0006,0.0004
+healthcare_visits,0.0008,0.0004
+race_NH Black,0.0,0.0
+race_Mexican American,0.0,0.0
+race_Other Hispanic,0.0,0.0
+race_Other/Multi,0.0,0.0
