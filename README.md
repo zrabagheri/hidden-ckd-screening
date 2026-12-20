@@ -86,3 +86,7 @@ data are stored in this repository; only aggregate results.
 
 CKD is defined from a single visit; awareness is self-reported; model metrics are unweighted;
 the lab-audit sample is random, unlike testing in practice. See the manuscript for details.
+
+## Contact
+
+Zahra Bagheri (zra.bagherii@gmail.com)
